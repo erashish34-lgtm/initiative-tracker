@@ -1,0 +1,207 @@
+<html><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"><style>
+  .dash-wrap { font-family: var(--font-sans); padding: 0 0 2rem; }
+  .dash-header { background: #1a1f2e; color: #fff; border-radius: var(--border-radius-lg); padding: 1.5rem 1.75rem; margin-bottom: 1.5rem; }
+  .dash-header h1 { margin: 0 0 4px; font-size: 20px; font-weight: 500; color: #fff; }
+  .dash-header p { margin: 0; font-size: 13px; color: #9ba3b8; }
+  .summary-bar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 1.75rem; }
+  .stat-card { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 14px 16px; text-align: center; }
+  .stat-num { font-size: 28px; font-weight: 500; line-height: 1; margin-bottom: 4px; }
+  .stat-label { font-size: 12px; color: var(--color-text-secondary); }
+  .stat-total .stat-num { color: var(--color-text-primary); }
+  .stat-done .stat-num { color: #3B6D11; }
+  .stat-prog .stat-num { color: #854F0B; }
+  .stat-pend .stat-num { color: #A32D2D; }
+  .section-title { font-size: 13px; font-weight: 500; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 10px; }
+  .section-group { margin-bottom: 1.5rem; }
+  .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+  .init-card { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: 6px; }
+  .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+  .card-name { font-size: 13.5px; font-weight: 500; color: var(--color-text-primary); line-height: 1.4; flex: 1; }
+  .badge { font-size: 11px; font-weight: 500; border-radius: 20px; padding: 2px 9px; white-space: nowrap; flex-shrink: 0; }
+  .badge-done { background: #EAF3DE; color: #3B6D11; }
+  .badge-prog { background: #FAEEDA; color: #854F0B; }
+  .badge-pend { background: #FCEBEB; color: #A32D2D; }
+  .card-cat { font-size: 11px; color: var(--color-text-tertiary); }
+  .card-desc { font-size: 12.5px; color: var(--color-text-secondary); line-height: 1.55; margin-top: 2px; }
+  .card-measure { font-size: 11.5px; color: var(--color-text-tertiary); border-top: 0.5px solid var(--color-border-tertiary); padding-top: 6px; margin-top: 4px; }
+  .impact-section { background: #1a1f2e; border-radius: var(--border-radius-lg); padding: 1.25rem 1.5rem; }
+  .impact-title { font-size: 13px; font-weight: 500; color: #9ba3b8; text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 12px; }
+  .impact-item { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+  .impact-item:last-child { margin-bottom: 0; }
+  .impact-dot { width: 6px; height: 6px; background: #5DCAA5; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+  .impact-text { font-size: 13px; color: #c8cedd; line-height: 1.55; }
+</style>
+
+</head><body><div class="dash-wrap">
+  <h2 class="sr-only">Initiative tracker dashboard for Associate Director, US Recruitments</h2>
+
+  <div class="dash-header">
+    <h1><i class="ti ti-chart-bar" aria-hidden="true" style="font-size:18px; margin-right:8px; vertical-align:-2px;"></i>Initiative Tracker</h1>
+    <p>Associate Director — US Recruitments &nbsp;·&nbsp; Reporting to AVP</p>
+  </div>
+
+  <div class="summary-bar">
+    <div class="stat-card stat-total">
+      <div class="stat-num">17</div>
+      <div class="stat-label">Total initiatives</div>
+    </div>
+    <div class="stat-card stat-done">
+      <div class="stat-num">9</div>
+      <div class="stat-label">Completed</div>
+    </div>
+    <div class="stat-card stat-prog">
+      <div class="stat-num">7</div>
+      <div class="stat-label">In progress</div>
+    </div>
+    <div class="stat-card stat-pend">
+      <div class="stat-num">1</div>
+      <div class="stat-label">Pending follow-up</div>
+    </div>
+  </div>
+
+  <div class="section-group">
+    <p class="section-title"><i class="ti ti-circle-check" aria-hidden="true" style="font-size:14px; vertical-align:-2px; margin-right:5px; color:#3B6D11;"></i>Completed</p>
+    <div class="cards-grid">
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">VMS/MSP fees</span><span class="badge badge-done">Completed</span></div>
+        <div class="card-cat">Operations &amp; Compliance</div>
+        <div class="card-desc">Identified and documented fee discrepancy, escalated to org level, coordinated with cross-dept teams and CS to correct in SN.</div>
+        <div class="card-measure"><i class="ti ti-flag" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>Completed</div>
+      </div>
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">Boolean AI training</span><span class="badge badge-done">Completed</span></div>
+        <div class="card-cat">Innovation</div>
+        <div class="card-desc">Trained AI on Boolean search logic to improve sourcing efficiency for the team.</div>
+        <div class="card-measure"><i class="ti ti-flag" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>Completed</div>
+      </div>
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">Client handbook</span><span class="badge badge-done">Completed</span></div>
+        <div class="card-cat">Operations &amp; Compliance</div>
+        <div class="card-desc">Built client-level handbook covering both delivery and CS sides.</div>
+        <div class="card-measure"><i class="ti ti-flag" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>Completed</div>
+      </div>
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">R&amp;R data check</span><span class="badge badge-done">Completed</span></div>
+        <div class="card-cat">Operations &amp; Compliance</div>
+        <div class="card-desc">Identified discrepancy in R&amp;R data and got it corrected.</div>
+        <div class="card-measure"><i class="ti ti-flag" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>Completed</div>
+      </div>
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">LinkedIn posting reallocation</span><span class="badge badge-done">Completed</span></div>
+        <div class="card-cat">Operations &amp; Compliance</div>
+        <div class="card-desc">Worked with core managers to close specific LinkedIn posting slots for testing on AT's ask.</div>
+        <div class="card-measure"><i class="ti ti-flag" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>Completed</div>
+      </div>
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">Delegating ISO audits</span><span class="badge badge-done">Completed</span></div>
+        <div class="card-cat">People &amp; Culture</div>
+        <div class="card-desc">Delegated ISO audit responsibilities to one of the core managers.</div>
+        <div class="card-measure"><i class="ti ti-flag" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>Completed</div>
+      </div>
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">Preparing responses for calling agents</span><span class="badge badge-done">Completed</span></div>
+        <div class="card-cat">Innovation</div>
+        <div class="card-desc">Drafted AI responses for real candidate-level interactions during calling.</div>
+        <div class="card-measure"><i class="ti ti-flag" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>Completed</div>
+      </div>
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">Repetitive roles automation</span><span class="badge badge-done">Completed</span></div>
+        <div class="card-cat">Innovation</div>
+        <div class="card-desc">Delegated to Garry — repetitive roles 
+added to SharePoint to enable automation for SEO-based AI searches, as 
+suggested by the LEO team.</div>
+        <div class="card-measure"><i class="ti ti-flag" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>Completed</div>
+      </div>
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">POD / full desk metrics</span><span class="badge badge-done">Completed</span></div>
+        <div class="card-cat">Analytics &amp; Insights</div>
+        <div class="card-desc">Coordinated with Rohit and delivery POCs to compile collective responses on metrics for Full Desk and POD models.</div>
+        <div class="card-measure"><i class="ti ti-flag" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>Completed</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-group">
+    <p class="section-title"><i class="ti ti-loader" aria-hidden="true" style="font-size:14px; vertical-align:-2px; margin-right:5px; color:#854F0B;"></i>In progress</p>
+    <div class="cards-grid">
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">Sitting alignment</span><span class="badge badge-prog">In progress</span></div>
+        <div class="card-cat">People &amp; Culture</div>
+        <div class="card-desc">Restructured seating using A–D 
+performance categorisation — A: high impact &amp; ownership, B: 
+consistent but needs direction, C: slow but trainable, D: at risk.</div>
+        <div class="card-measure"><i class="ti ti-clock" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>Measurement pending</div>
+      </div>
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">Indeed budgeting</span><span class="badge badge-prog">In progress</span></div>
+        <div class="card-cat">Operations &amp; Compliance</div>
+        <div class="card-desc">Identified as an area to review; details being actively worked on.</div>
+        <div class="card-measure"><i class="ti ti-clock" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>Under review</div>
+      </div>
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">Target revisit</span><span class="badge badge-prog">In progress</span></div>
+        <div class="card-cat">Strategy &amp; Planning</div>
+        <div class="card-desc">Revisiting recruiter targets based on 
+skill and client potential with core managers. First discussion done; 
+individual data review underway.</div>
+        <div class="card-measure"><i class="ti ti-clock" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>Due May 30</div>
+      </div>
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">Recruiter playbook (dos &amp; don'ts)</span><span class="badge badge-prog">In progress</span></div>
+        <div class="card-cat">People &amp; Culture</div>
+        <div class="card-desc">Built comprehensive playbook with dos &amp; don'ts and best practices. First cut shared with Gurman for review.</div>
+        <div class="card-measure"><i class="ti ti-clock" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>Review with Gurman</div>
+      </div>
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">Average time to hire</span><span class="badge badge-prog">In progress</span></div>
+        <div class="card-cat">Analytics &amp; Insights</div>
+        <div class="card-desc">Analysed time from joining and floor-hit 
+date to first hire. Created background buckets: Fresher, Non-Staffing, 
+US Staffing. Follow-up with site head pending.</div>
+        <div class="card-measure"><i class="ti ti-clock" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>Follow-up pending</div>
+      </div>
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">Venus-level intervention</span><span class="badge badge-prog">In progress</span></div>
+        <div class="card-cat">Strategy &amp; Planning</div>
+        <div class="card-desc">Mapping transactional tasks where AVP has direct intervention to create a clear ownership structure.</div>
+        <div class="card-measure"><i class="ti ti-clock" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>In progress</div>
+      </div>
+      <div class="init-card">
+        <div class="card-top"><span class="card-name">AI adoption &amp; utilisation review</span><span class="badge badge-prog">In progress</span></div>
+        <div class="card-cat">Innovation</div>
+        <div class="card-desc">Collating AI practices and innovations from the team; first cut shared with leadership.</div>
+        <div class="card-measure"><i class="ti ti-clock" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>First cut shared</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-group">
+    <p class="section-title"><i class="ti ti-alert-circle" aria-hidden="true" style="font-size:14px; vertical-align:-2px; margin-right:5px; color:#A32D2D;"></i>Awaiting follow-up</p>
+    <div class="cards-grid">
+      <div class="init-card" style="border-color: var(--color-border-danger);">
+        <div class="card-top"><span class="card-name">Recruiter-wise bifurcation</span><span class="badge badge-pend">Follow-up needed</span></div>
+        <div class="card-cat">Analytics &amp; Insights</div>
+        <div class="card-desc">Recruiter-wise mapping shared with Taljeet. Follow-up discussion with Taljeet and Sumit yet to be scheduled.</div>
+        <div class="card-measure"><i class="ti ti-user" aria-hidden="true" style="font-size:12px; margin-right:4px;"></i>Pending — Taljeet &amp; Sumit</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="impact-section">
+    <p class="impact-title"><i class="ti ti-trophy" aria-hidden="true" style="font-size:14px; margin-right:6px; vertical-align:-2px; color:#5DCAA5;"></i>Org-level impact highlights</p>
+    <div class="impact-item">
+      <div class="impact-dot"></div>
+      <div class="impact-text">VMS/MSP fee discrepancy escalated to org level — initiated by self; cross-department coordination and SN correction completed</div>
+    </div>
+    <div class="impact-item">
+      <div class="impact-dot"></div>
+      <div class="impact-text">Performance-led seating model introduced — A–D categorisation across the floor with measurable productivity goals</div>
+    </div>
+    <div class="impact-item">
+      <div class="impact-dot"></div>
+      <div class="impact-text">AI &amp; Boolean training operationalised — team-wide adoption tracked; calling agent AI responses drafted and deployed</div>
+    </div>
+  </div>
+</div>
+</body></html>
